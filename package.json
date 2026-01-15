@@ -1,0 +1,23 @@
+{
+  "name": "huematrix",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "color-picker"
+  ],
+  "homepage": "https://github.com/mjmaurya/huematrix#readme",
+  "bugs": {
+    "url": "https://github.com/mjmaurya/huematrix/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mjmaurya/huematrix.git"
+  },
+  "license": "ISC",
+  "author": "Manoj Kumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
